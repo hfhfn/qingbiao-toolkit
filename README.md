@@ -81,11 +81,44 @@ Agent 使用者请直接读对应的 `SKILL.md`；本文件是人类阅读的项
 > 本仓库开源的是**方法与引擎**——生成、排版、审查、质检的完整能力；
 > 不包含任何真实项目的招标文件、标书案例库或企业私有数据。
 
+## 5分钟复现：审标实测
+
+不用装包，clone 下来直接跑仓库自带的埋雷样本：
+
+```bash
+git clone https://github.com/hfhfn/qingbiao-toolkit.git
+cd bid-toolkit
+python -m bid_toolkit review examples/埋雷招标文件示例.md -o 审标报告.md
+```
+
+预期输出：
+
+```
+命中: 44 处风险点 (已排除噪音+合并同类)
+  🔴 致命风险:    14 项
+  🟡 警告:         6 项
+  📄 证明材料:     7 项
+  ⚠️ ▲/★标识:     5 处
+  ⏰ 时间节点:     4 项
+  🔗 商务门槛:     2 项
+  🔵 合同约束:     2 项
+```
+
+判词库共 **290 条**（words 231 + patterns 53 + marks 6），全部在这个文件里，可自行核对：
+
+```bash
+python -c "import json;d=json.load(open(bid_toolkit/review/keywords_risk.json,encoding=utf-8));print(sum(len(c.get(words,[]))+len(c.get(patterns,[]))+len(c.get(marks,[])) for c in d[categories]))"
+```
+
+完整报告样例见 `examples/埋雷招标文件_审标报告示例.md`。
+
 ## 快速开始
+
 
 ### 一行命令安装
 
 ```bash
+# GitHub
 pip install git+https://github.com/hfhfn/qingbiao-toolkit.git
 ```
 
