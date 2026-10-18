@@ -1062,7 +1062,7 @@ def check_docx(docx_path, config=None):
         results['pass'].append({'type': '全角半角', 'detail': '未发现问题'})
 
     # --- 检查5b: 中文标点规范（引号用法 + 并列顿号） ---
-    # 铁律来源：内部规则沉淀 2026-09-02 主人纠错沉淀
+    # 规则来源：2026-09-02 内部实战纠错沉淀
     # ① 中文默认用双引号“ ”，单引号只在双引号内再引用时用
     # ② 两个并列引号词之间必须用顿号“、”
     def _chinese_punct_standard(full_text):
