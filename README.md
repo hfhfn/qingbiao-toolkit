@@ -107,7 +107,7 @@ python -m bid_toolkit review examples/埋雷招标文件示例.md -o 审标报�
 判词库共 **290 条**（words 231 + patterns 53 + marks 6），全部在这个文件里，可自行核对：
 
 ```bash
-python -c "import json;d=json.load(open(bid_toolkit/review/keywords_risk.json,encoding=utf-8));print(sum(len(c.get(words,[]))+len(c.get(patterns,[]))+len(c.get(marks,[])) for c in d[categories]))"
+python -c 'import json;d=json.load(open("bid_toolkit/review/keywords_risk.json",encoding="utf-8"));print(sum(len(c.get("words",[]))+len(c.get("patterns",[]))+len(c.get("marks",[])) for c in d["categories"]))'
 ```
 
 完整报告样例见 `examples/埋雷招标文件_审标报告示例.md`。
