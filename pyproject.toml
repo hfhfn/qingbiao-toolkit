@@ -7,7 +7,7 @@ name = "bid-toolkit"
 version = "4.1.0"
 description = "招投标全流程工具链（招标侧+投标侧）——招标文件生成与合规审查、Markdown转Word排版、格式检测、脱敏扫描、三层审标、素材库管家、零依赖RAG、桌面GUI"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "CC BY-NC 4.0"}
 requires-python = ">=3.10"
 authors = [
     {name = "一叶浮萍 (hfhfn)", email = "hfhfn@sina.com"}
@@ -26,7 +26,7 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Legal Industry",
     "Topic :: Office/Business :: Office Suites",
-    "License :: OSI Approved :: MIT License",
+    "License :: Free for non-commercial use",
     "Programming Language :: Python :: 3",
 ]
 
