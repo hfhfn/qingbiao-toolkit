@@ -1,4 +1,4 @@
-# 📝 bid-toolkit — 标书自动化工具链
+# 📝 qingbiao-toolkit（擎标）— 标书自动化工具链
 
 > AI写标书不是新鲜事，但"AI按你的格式规范严格生成文档"才是真正的提效。
 
@@ -86,7 +86,7 @@ Agent 使用者请直接读对应的 `SKILL.md`；本文件是人类阅读的项
 
 ```bash
 git clone https://github.com/hfhfn/qingbiao-toolkit.git
-cd bid-toolkit
+cd qingbiao-toolkit
 python -m bid_toolkit review examples/埋雷招标文件示例.md -o 审标报告.md
 ```
 
@@ -197,7 +197,7 @@ bid rag query "投标保证金" --project demo --top-k 5
 
 ```bash
 git clone https://github.com/hfhfn/qingbiao-toolkit.git
-cd bid-toolkit
+cd qingbiao-toolkit
 pip install -r requirements.txt
 python scripts/bid_engine.py 标书.md -o 标书.docx
 ```
@@ -658,7 +658,7 @@ python scripts/parse_bid.py 招标文件.pdf -o 招标摘要.json --pretty
 项目按**甲方/乙方**双角色分区，一眼看懂哪边用哪块：
 
 ```
-bid-toolkit/
+qingbiao-toolkit/
 │
 ├── 🏢 乙方工具（投标方）—— 写投标文件
 │   ├── config.yaml                  # 格式配置（字体/字号/行距，改这里适配任何招标要求）
@@ -711,6 +711,7 @@ bid-toolkit/
 │   ├── docs/
 │   │   ├── checklist.md              # 标书排版自检清单
 │   │   ├── prompts.md                # AI标书提示词参考
+│   │   ├── 专项攻略-从零教Agent做标书流水线.md  # 标书自动化流水线搭建攻略
 │   │   ├── RFP甲方实测报告.md         # RFP模块测试报告
 │   │   └── RFP验证报告.md             # RFP模块验证报告
 │   ├── samples/                      # 示例标书文件（查重历史库默认路径）
