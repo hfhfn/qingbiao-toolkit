@@ -6,7 +6,7 @@
 ## 运行
 
 ```bash
-cd bid-toolkit
+cd qingbiao-toolkit
 python -m bid_toolkit.render_docx \
   examples/sample_express_station/content.json \
   examples/sample_express_station/output.docx
